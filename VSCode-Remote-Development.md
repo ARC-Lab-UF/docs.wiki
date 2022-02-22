@@ -4,6 +4,8 @@ Visual Studio Code makes development on a remote server incredibly simple. This 
 
 > **Note: In this article, Visual Studio Code may be referred to by its colloquial nickname "VSCode."**
 
+> **Note: This tutorial does not cover X11 forwarding, meaning it will not allow you to run GUI applications on the server. See other wiki articles for connecting to the server.**
+
 ## Table of Contents
 0. [Prerequisites](#0-prerequisites)
 1. [Install VSCode Extensions](#1-install-vscode-extensions)
