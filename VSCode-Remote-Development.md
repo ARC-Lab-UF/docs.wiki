@@ -13,6 +13,7 @@ Visual Studio Code makes development on a remote server incredibly simple. This 
 3. [Connect to the Server](#3-connect-to-the-server)
 4. [Navigate to a Project Folder](#4-navigate-to-a-project-folder)
 5. [Install Remote Extensions](#5-optional-install-remote-extensions)
+6. [More Information](#more-information)
 
 ***
 
@@ -96,3 +97,6 @@ For example, if you plan on using Python on the server, the Python extension may
 > Note: At this point, you may need to reload the VSCode window by either by clicking the gear icon in the bottom left, pressing `Command Palette...`, and typing `>Developer: Reload Window` and pressing Enter. You may also have to Kill your terminal and create a fresh one by pressing the 🗑 (garbage bin) icon in the active terminal and pressing `View > Terminal` to create a new one.
 
 At this point, two things should change. If you open a Python source file, you should see a Green Play button in the top right. If you see this, the Python extension is working.
+
+# More Information
+For additional instructions and information, visit the [Visual Studio Code Official Documentation for Remote Developmen using SSH](https://code.visualstudio.com/docs/remote/ssh).
