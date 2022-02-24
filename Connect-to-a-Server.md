@@ -14,7 +14,7 @@ UFAD servers use your UF GatorLink username and password for authentication. Thi
 ***
 
 # Prerequisites
-Your local computer must either be on the UF Wireless network (`eduroam`) or connected to the [UF VPN service](https://it.ufl.edu/ict/documentation/network-infrastructure/vpn/)).
+Your local computer must either be on the UF Wireless network (`eduroam`) or connected to the [UF VPN service](https://it.ufl.edu/ict/documentation/network-infrastructure/vpn/).
 
 # Connect to the Server
 Click on the operating system to see details on connecting to a remote server.
