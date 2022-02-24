@@ -140,18 +140,20 @@ Enter your password when the prompt appears. You are now connected and ready to 
 
 
 # Transferring Data
-## SFTP
-SFTP, or secure file transfer protocol, works well for small to medium data transfers and is appropriate for both small and large data files.
-
+A common important task is to transfer files between your host machine and the server. There are several GUI and CLI tools to accomplish this.
+## GUI Choices
 If you would like to use a Graphical User Interface, we recommend:
 * [FileZilla](https://filezilla-project.org/download.php?show_all=1) for Windows or MacOS X
-* [WinSCP](http://winscp.net/eng/index.php) for Windows. If you wish to open files with WinSCP, you can choose to open files in something other than the default editor by clicking the option tab, preferences, editors, Add.  Then either specify an external editor to use (for example notepad++) or use the associated application with your windows machine (like open csv using excel). Feel free to specify a file type and press ok.  Make sure to double check the editor preference order.
+* [WinSCP](http://winscp.net/eng/index.php) for Windows. 
+  * If you wish to open files with WinSCP, you can choose to open files in something other than the default editor by clicking the option tab, preferences, editors, Add.  Then either specify an external editor to use (for example notepad++) or use the associated application with your windows machine (like open csv using excel). Feel free to specify a file type and press ok.  Make sure to double check the editor preference order.
 * [Cyberduck](http://cyberduck.ch/) for MacOS X
 
-After you have chosen and downloaded a client, configure the client to connect to `<server>.hcs.ufl.edu`, specifying port number 22. Use your username and password to log in.
+After you have chosen and downloaded a client, configure the client to connect to `<server>.hcs.ufl.edu`, specifying port number `22`. Use your username and password (or possibly an SSH key) to log in.
 
-## SCP
-TODO
+## Command line choices
+* SFTP 
+* SCP
+<!-- TODO add descriptions of how they work -->
 
 
 # Editing your Files
