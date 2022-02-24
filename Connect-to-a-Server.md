@@ -192,7 +192,7 @@ You can also use your favorite file editor on your local machine, and then trans
 See [this page](http://google.com) for a tutorial on how to connect your local VSCode instance to a remote server.
 
 
-# Using installed software
+# Using Installed Software
 Access to installed software is provided through Environment Modules.
 
 The following command can be used to browse the full list of available modules:
