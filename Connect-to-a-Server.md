@@ -1,3 +1,5 @@
+_Author: Benjamin Wheeler (@benjamin051000)_
+
 UFAD servers use your UF GatorLink username and password for authentication. This guide will show you how to connect via SSH to a remote UF-network linux server using GatorLink Authentication, and SSH keys.
 
 > **Note:** For any given command, \<username> should be replaced with the GatorLink username. \<server> should be replaced with a server hostname. For example, if you are referencing the command `ssh <username>@<server>`, your GatorLink username is `albert`, and the server you wished to use is `my-server.com`, you would use the following command:<br/><br/> ```ssh albert@my-server.com```
