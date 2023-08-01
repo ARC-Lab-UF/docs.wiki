@@ -41,5 +41,3 @@ Most of the settings you can leave default, but I like to check the following bo
 Finally, if everything worked, you should have a GUI desktop window. Open up a Terminal window and you can use commands as if you were connected via SSH, but any GUI apps like Modelsim, Quartus, etc. will open in this window. 
 
 Closing the window should by default save your session, as if you "paused" an x2go session. 
-
-![nxplayer bin_IPY9bHmmxZ](https://user-images.githubusercontent.com/1278350/229315944-867c2187-c9e9-42e6-bf4a-549a35d4b901.png)
