@@ -1,6 +1,6 @@
 # Connecting to the SHREC Servers with NoMachine
 
-NoMachine is a remote desktop tool that uses NX technology, and serves a similar purpose to tools like x2go.
+NoMachine is a remote desktop tool that uses NX technology, and serves a similar purpose to tools like x2go. It provides a relatively fast desktop environment that allows the user to open GUI applications, e.g., Quartus, Modelsim, etc.
 
 ## Installation
 
