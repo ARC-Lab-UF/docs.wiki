@@ -3,7 +3,7 @@ For basic command-line tasks, the easiest way to run connect to our servers is u
 Most modern operating systems (Windows 11, macOS, Linux) ship with an SSH client pre-installed. 
 
 ## SSH Login
-To login to a server, we will use the `ssh` command. You can run this from a terminal shell on your laptop
+To login to a server, we will use the `ssh` command. You can run this from a terminal shell on your laptop/PC. 
 
 https://apps.microsoft.com/store/detail/windows-terminal/9N0DX20HK701
 
