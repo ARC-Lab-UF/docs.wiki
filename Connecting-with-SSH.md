@@ -26,6 +26,22 @@ For example, the following command would start an SSH session for the `foo` user
 
 After running the `ssh` command above, if everything is configured properly, you should be prompted to enter your password. This should be your GatorLink login password. If your password is not working, make sure your username is correct, and that your advising student or Dr. Stitt has indeed requested an account be created for you.
 
+## SSH Configuration File
+SSH provides the ability to create a `config` file __on your local computer__ stored at `~/.ssh/config`, where `~` is an alias for you user/home directory. This file is not mandatory, but it will greatly reduce the amount of typing you need to do to login to the servers.
+
+In short, for example, it means you can type `ssh treb00` instead of `username@ece-b312-treb00.hcs.ufl.edu` every time you login.
+
+If it doesn't already exist, create it using the text editor of your choice, and add the following contents, replacing `<username>` with your GatorLink username.
+
+```
+Host treb00 treb01 shrec3 shrec4
+    User <username>
+    HostName ece-b312-%h.hcs.ufl.edu
+    IdentityFile ~/.ssh/id_ed25519
+```
+
+This `config` file basically allows you to set SSH options based on which "host" you specify on the command line. So when we type `ssh treb00`, it will apply all of these options automatically. The `IdentityFile` option is unnecessary if you only have one SSH key pair, as SSH will use one by default if it is in your `~/.ssh` directory. The `%h` in the `HostName` option gets replaced with the specified `Host`.
+
 ## Next Steps
 Once you have verified that you can authenticate and login to the servers with SSH, you can proceed.
 
