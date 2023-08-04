@@ -20,7 +20,7 @@ The previous command should have created the key pair in the `~/.ssh` directory 
 
 `~/.ssh/id_ed25519` is your private key and `~/.ssh/id_ed25519.pub` is your public key. 
 
-IMPORTANT: NEVER share the contents of your private key. Don't post it or store it online.
+> IMPORTANT: NEVER share the contents of your private key. Don't post it or store it online.
 
 ## Copying Public Key to Server
 Next, you must copy the public key that was generated in the previous step to the server(s) you wish to connect to. Note that your user directory on the servers is stored on a NAS, and is shared across all of the available servers. So copying the public key to your user directory will affectively give you the ability to login to all of these servers using the key pair.
