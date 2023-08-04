@@ -1,4 +1,5 @@
-# Quick Links
-### Working on UF-network Linux servers
+## Quick Links
 * [[Connecting with SSH]]
-* [[VS Code Remote Development]]
+* [[SSH Key Authentication]]
+* [[File Management]]
+* [[Graphical User Interfaces]]
