@@ -38,7 +38,7 @@ If it connected successfully, the bottom left corner of your VS Code window shou
 
 At this point, you have successfully connected to the server.
 
-# Using the Terminal
+## Using the Terminal
 VS Code's remote extension also allows you to open terminal shells from within VS Code, so you don't have to manage separate windows. 
 
 To open a Terminal in VS Code, do one of the following (whichever you find most convenient):
