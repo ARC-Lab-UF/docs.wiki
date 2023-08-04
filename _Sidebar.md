@@ -1,4 +1,4 @@
 # Quick Links
 ### Working on UF-network Linux servers
-* [[Connect to a Server]]
-* [[VSCode Remote Development]]
+* [[Connecting with SSH]]
+* [[VS Code Remote Development]]
